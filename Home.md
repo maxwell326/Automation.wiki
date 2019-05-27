@@ -1,4 +1,4 @@
-The Automation wiki!
+## The Automation wiki!
 
 ### This is the first entry in the wiki
 
@@ -8,7 +8,7 @@ Here's how to get started. Fore alternative methods go [[here|Installation#alter
 
 For contributing see the [[Contributions]] guide
 
-## Alternative Guides
+## Alternative Methods
 
 List of alternative installation methods:
 
