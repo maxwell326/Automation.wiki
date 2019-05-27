@@ -1,0 +1,3 @@
+- [[Contributions]]
+   - [[Installation#contribute]]
+- [link to repository](https://github.com/maxwell326/Automation)
